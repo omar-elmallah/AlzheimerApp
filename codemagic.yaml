@@ -1,0 +1,11 @@
+workflows:
+  react-native-android:
+    name: Build Android APK
+    environment:
+      node: latest
+      java: 17
+    scripts:
+      - npm install
+      - cd android && ./gradlew assembleRelease
+    artifacts:
+      - android/app/build/outputs/apk/release/app-release.apk
