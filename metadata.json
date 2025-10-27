@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AlzheimerApp Suite",
+  "description": "An enhanced, all-in-one caregiving application. Features local authentication, medication reminders with notifications, an emergency alert button, and real-time GPS tracking. The UI/UX has been redesigned for accessibility and ease of use by elderly users and their caregivers. (تطبيق رعاية شامل ومحسّن. يتميز بالمصادقة المحلية، وتذكيرات الأدوية مع الإشعارات، وزر تنبيه للطوارئ، وتتبع GPS في الوقت الفعلي. تم إعادة تصميم واجهة المستخدم لتكون سهلة الوصول والاستخدام من قبل كبار السن ومقدمي الرعاية لهم.)",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
